@@ -10,5 +10,5 @@
 ### Run
 1. **Run the application**
     - Type `python run.py` in the main project directory
-2. Refer to the GUI 
+2. Refer to the [GUI description](https://github.com/enph1759/ota/wiki/GUI) page of the wiki
 
