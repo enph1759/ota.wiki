@@ -10,4 +10,5 @@
 ### Run
 1. **Run the application**
     - Type `python run.py` in the main project directory
+2. Refer to the GUI 
 
